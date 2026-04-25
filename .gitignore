@@ -1,0 +1,33 @@
+# Build outputs
+/dist/
+/*.exe
+/*.dll
+/*.so
+/*.dylib
+/*.test
+/*.out
+
+# Go caches
+/.cache/
+/vendor/
+
+# Coverage and profiling
+/coverage.out
+/coverage.html
+/cpu.prof
+/mem.prof
+/profile.out
+
+# Local env and temp files
+/.env
+/.env.*
+*.tmp
+*.temp
+*.log
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
